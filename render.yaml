@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: smart-study-planner-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
